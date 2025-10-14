@@ -3,7 +3,7 @@
 <h5 align="center">If you like DynamicCoT, please give us a star ⭐ on GitHub for the latest update. </h5>
 
 <h5 align="center">
-<a><img src='https://img.shields.io/badge/Arxiv-Paper-Red'></a>
+<a href="https://arxiv.org/abs/2510.09358"><img src='https://img.shields.io/badge/Arxiv-Paper-Red'></a>
 <a href="https://huggingface.co/bytedance-research/DynamicCoT">
     <img 
         src="https://img.shields.io/badge/HuggingFace-Model-yellow?logo=huggingface&logoColor=yellow" 
@@ -102,7 +102,7 @@ If this work is helpful for your research, please consider citing the following 
 @article{ma2025dynamiccot,
   title={Boosting Multi-modal Keyphrase Prediction with Dynamic Chain-of-Thought in Vision-Language Models},
   author={Ma, Qihang and Li, Shengyu and Tang, Jie and Yang, Dingkang and Chen, shaodong and Zhang, Yingyi and Feng, Chao and Ran, Jiao},
-  journal={},
+  journal={arXiv preprint arXiv:2510.09358},
   year={2025}
 }
 ```
